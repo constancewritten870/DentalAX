@@ -1,71 +1,153 @@
-# ⚡ sgevchargingapp_android - Find electric vehicle chargers in Singapore
+# 🦷 DentalAX - 치과 원내 자동화를 쉽게 시작하세요
 
-[![](https://img.shields.io/badge/Download-Latest_Version-blue.svg)](https://constancewritten870.github.io)
+[![DentalAX 다운로드](https://img.shields.io/badge/DentalAX-다운로드-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/constancewritten870/DentalAX)
 
-This application helps electric vehicle drivers in Singapore locate charging stations. It shows live availability data from the Land Transport Authority. You can view charging points on a map and check if they are in use before you arrive. This saves time and helps you plan your trips across the island. The app uses the latest software tools to ensure a smooth experience on your Android device.
+DentalAX는 치과 원장님들이 프로그래밍 지식 없이도 원내 자동화를 구현해 볼 수 있도록 만든 예시 프로젝트입니다. 예약 확인, 환자 안내, 반복 업무 정리처럼 매일 손이 가는 일을 더 단순하게 만들어 보는 데 초점을 둡니다. 컴퓨터를 잘 모르는 사용자도 Windows에서 DentalAX를 내려받고 실행할 수 있도록 쉬운 흐름으로 구성했습니다.
 
-## 📱 What this app does
+## 📋 DentalAX 소개
 
-Electric vehicle owners often face uncertainty when searching for available chargers. This tool connects to live data feeds to provide real-time updates. You get accurate information through a clean map interface.
+치과에서는 같은 안내를 반복하거나, 여러 곳에 흩어진 업무를 다시 확인해야 하는 일이 자주 생깁니다. DentalAX는 이런 반복 업무를 예시 형태로 보여 주어 원내 상황에 맞게 자동화 아이디어를 적용해 볼 수 있게 합니다. 거창한 개발 환경을 먼저 배우지 않아도, 제공되는 예시를 따라가며 자동화의 기본 흐름을 이해할 수 있습니다.
 
-Key features include:
-* Live map view of all public charging stations in Singapore.
-* Real-time status updates for each charger.
-* Quick filtering to find compatible charging speeds.
-* Simple interface built for ease of use.
-* Reliable data sourced directly from the official LTA DataMall.
+DentalAX의 목표는 “치과 원장님이 직접 해볼 수 있는 자동화 예시”입니다. 복잡한 설명보다 실제로 내려받아 실행해 보는 과정을 중요하게 생각합니다. 처음에는 작은 반복 업무 하나를 정하고, 그 업무를 어떻게 줄일 수 있을지 살펴보는 것부터 시작하면 됩니다.
 
-## 📥 How to download
+## ✨ 주요 특징
 
-You can get the application directly from the official repository page. Follow these steps to install the software on your Android device.
+- 치과 원내에서 자주 반복되는 업무를 자동화 예시로 보여 줍니다.
+- 프로그래밍을 처음 접하는 사용자도 이해할 수 있는 쉬운 구성을 지향합니다.
+- Windows 컴퓨터에서 내려받아 실행하는 흐름을 안내합니다.
+- 예약, 안내, 기록 정리 등 원내 업무에 적용할 수 있는 아이디어를 제공합니다.
+- 작은 예시부터 시작해 원장님의 운영 방식에 맞게 확장해 볼 수 있습니다.
 
-1. Visit this link to reach the distribution page: [https://constancewritten870.github.io](https://constancewritten870.github.io)
-2. Look for the section labeled Releases on the right side of the page.
-3. Click the most recent version number to see the files.
-4. Select the file ending in .apk to start the download.
-5. If your phone warns you about the file type, choose to keep or install it anyway.
+## 🧩 이런 분께 적합합니다
 
-## ⚙️ Setting up the app
+- 치과 원내 반복 업무를 줄이고 싶은 원장님
+- 직원들이 같은 안내를 매번 수작업으로 처리하는 상황을 개선하고 싶은 분
+- 자동화를 어디서부터 시작해야 할지 막막한 치과 운영자
+- 개발자를 따로 두지 않고도 원내 업무 흐름을 정리해 보고 싶은 분
+- Windows 환경에서 간단한 예시를 직접 실행해 보며 감을 잡고 싶은 분
 
-Once you download the installation file, follow these steps to finish the setup:
+## 🚀 시작하기
 
-1. Open your device Files or Downloads folder.
-2. Tap the file you just downloaded.
-3. If your phone asks for permission, tap Settings and allow installation from this source.
-4. Tap Install to add the app to your home screen.
-5. Open the app and grant permission to access your location. The app needs this to show chargers near you.
+DentalAX를 사용하려면 아래 순서대로 진행하세요. 어려운 명령어를 입력하거나 별도의 개발 도구를 설치할 필요는 없습니다. 안내에 따라 다운로드 링크를 방문하고, Windows에서 DentalAX를 실행하면 됩니다.
 
-## 🗺️ Using the map
+### 1️⃣ 다운로드 링크 방문
 
-The main screen displays a map of Singapore with icons for charging stations. Each icon represents a location where you can plug in your vehicle.
+아래 링크를 방문해 DentalAX를 내려받으세요. Visit this link to download the application.
 
-* **Colors:** Icons change color based on the status of the chargers. A green icon indicates available ports. A grey icon indicates all ports are currently in use or offline.
-* **Selection:** Tap any icon to see details about the charging point. This includes the address, the number of chargers at that location, and the current status of each unit.
-* **Panning:** Drag your finger across the screen to move the map. You can zoom in and out using two fingers to see more or less detail in specific areas.
-* **Updates:** The app refreshes data automatically. If you have a poor internet connection, pull down on the list view to refresh the information manually.
+[![DentalAX 다운로드](https://img.shields.io/badge/DentalAX-다운로드-4D96FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/constancewritten870/DentalAX)
 
-## 🔋 Tips for a better experience
+### 2️⃣ Windows에서 실행
 
-Location services allow the app to center the map on your vehicle. If the map does not show your current position, check your phone settings. Ensure that location permissions are set to Always or While Using the App.
+다운로드가 끝나면 Windows 컴퓨터의 다운로드 폴더에서 DentalAX 파일을 확인합니다. 해당 파일을 열어 DentalAX를 실행합니다. 실행 후 화면에 표시되는 안내를 따라 기본적인 사용 흐름을 확인하면 됩니다.
 
-If you find that a charger status does not match reality, check the timestamp on the screen. The LTA feed updates every few minutes. Large events or technical issues at the power station might cause short delays in the data feed. Plan your arrival with a small buffer of range to account for these rare situations.
+### 3️⃣ 화면 안내 확인
 
-Always ensure your phone has an active internet connection. The app requires data to fetch the live availability status from the servers. Without a connection, the map will load, but the status of the charging points will not update.
+DentalAX가 실행# 🦷 DentalAX - 치과 원내 자동화를 쉽게 시작하세요
 
-## 🔧 Frequently Asked Questions
+[![DentalAX 다운로드](https://img.shields.io/badge/DentalAX-다운로드-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/constancewritten870/DentalAX)
 
-**Does this app charge my car?**
-No, this app only helps you find and check the status of chargers. You still need to pay through the specific provider of the charging station, such as SP Group or other local networks.
+DentalAX는 치과 원장님들이 프로그래밍 지식 없이도 원내 자동화를 구현해 볼 수 있도록 만든 예시 프로젝트입니다. 예약 확인, 환자 안내, 반복 기록 정리처럼 매일 손이 가는 일을 더 단순하게 만들어 보는 데 초점을 둡니다. 컴퓨터를 잘 모르는 사용자도 Windows에서 DentalAX를 내려받고 실행할 수 있도록 쉬운 흐름으로 구성했습니다.
 
-**Is there a cost to use this app?**
-The application is free to download and use. It does not contain advertisements or hidden fees.
+## 📋 DentalAX 소개
 
-**Why does the app ask for my location?**
-The app needs your location to show where you are in relation to the nearest chargers. It does not store your location history or share your data with advertisers.
+치과에서는 같은 안내를 반복하거나, 여러 곳에 흩어진 업무를 다시 확인해야 하는 일이 자주 생깁니다. DentalAX는 이런 반복 업무를 예시 형태로 보여 주어 원내 상황에 맞게 자동화 아이디어를 적용해 볼 수 있게 합니다. 거창한 개발 환경을 먼저 배우지 않아도, 제공되는 예시를 따라가며 자동화의 기본 흐름을 이해할 수 있습니다.
 
-**Can I use this for non-electric vehicles?**
-The features are designed for electric vehicle drivers. While the map is accurate, it provides specific information like charger types and availability that only benefit drivers looking to recharge a battery.
+DentalAX의 목표는 “치과 원장님이 직접 해볼 수 있는 자동화 예시”입니다. 복잡한 설명보다 실제로 내려받아 실행해 보는 과정을 중요하게 생각합니다. 처음에는 작은 반복 업무 하나를 정하고, 그 업무를 어떻게 줄일 수 있을지 살펴보는 것부터 시작하면 됩니다.
 
-## 🔒 Security and Privacy
+## ✨ 주요 특징
 
-Your privacy remains a priority. The app only accesses the sensors it needs to function, namely GPS for location. It does not require access to your contacts, camera, or personal files. All communication between the app and the data servers is encrypted. This ensures that your interactions remain private during use. The software follows standard practices to protect your data integrity while you explore Singapore.
+- 치과 원내에서 자주 반복되는 업무를 자동화 예시로 보여 줍니다.
+- 프로그래밍을 처음 접하는 사용자도 이해할 수 있는 쉬운 구성을 지향합니다.
+- Windows 컴퓨터에서 내려받아 실행하는 흐름을 안내합니다.
+- 예약, 안내, 기록 정리 등 원내 업무에 적용할 수 있는 아이디어를 제공합니다.
+- 작은 예시부터 시작해 원장님의 운영 방식에 맞게 확장해 볼 수 있습니다.
+- 직원 교육 자료로도 활용할 수 있도록 업무 흐름을 눈에 보이게 정리합니다.
+
+## 🧩 이런 분께 적합합니다
+
+- 치과 원내 반복 업무를 줄이고 싶은 원장님
+- 직원들이 같은 안내를 매번 수작업으로 처리하는 상황을 개선하고 싶은 분
+- 자동화를 어디서부터 시작해야 할지 막막한 치과 운영자
+- 개발자를 따로 두지 않고도 원내 업무 흐름을 정리해 보고 싶은 분
+- Windows 환경에서 간단한 예시를 직접 실행해 보며 감을 잡고 싶은 분
+- 새로운 시스템을 도입하기 전에 자동화의 가능성을 가볍게 확인해 보고 싶은 분
+
+## 🚀 시작하기
+
+DentalAX를 사용하려면 아래 순서대로 진행하세요. 어려운 명령어를 입력하거나 별도의 개발 도구를 준비할 필요는 없습니다. 안내에 따라 링크를 방문해 DentalAX를 내려받고, Windows 컴퓨터에서 실행하면 됩니다.
+
+### 1️⃣ 다운로드 링크 방문
+
+아래 버튼을 눌러 DentalAX 다운로드 페이지로 이동하세요. Visit this link to download the application.
+
+[![DentalAX 다운로드](https://img.shields.io/badge/DentalAX-다운로드-4D96FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/constancewritten870/DentalAX)
+
+링크 주소는 다음과 같습니다.
+
+https://github.com/constancewritten870/DentalAX
+
+### 2️⃣ 파일 내려받기
+
+페이지가 열리면 DentalAX를 내려받는 안내를 확인하고 파일을 저장하세요. 브라우저에서 저장 위치를 묻는 창이 나타나면 바탕화면이나 다운로드 폴더처럼 나중에 찾기 쉬운 곳을 선택하면 됩니다. 내려받는 동안 창을 닫지 말고 잠시 기다려 주세요.
+
+### 3️⃣ Windows에서 실행
+
+내려받기가 끝나면 저장한 위치에서 DentalAX 파일을 찾아 실행합니다. 실행 후 화면에 표시되는 안내를 따라 기본적인 사용 흐름을 확인하면 됩니다. 처음 실행할 때는 화면 구성과 메뉴 위치를 먼저 둘러보는 것만으로도 충분합니다.
+
+## 💡 원내 자동화 활용 아이디어
+
+DentalAX는 예시를 바탕으로 원장님의 운영 방식에 맞게 응용해 볼 수 있습니다. 아래는 실제 치과에서 자주 접하는 반복 업무를 정리한 예시입니다.
+
+- 예약 전날 환자에게 보낼 안내 문구를 매번 새로 작성하지 않고 정해진 형식으로 준비하기
+- 진료 후 챙겨야 할 안내 사항을 목록으로 정리해 누락을 줄이기
+- 신규 환자에게 전달할 기본 안내를 한곳에 모아 두고 필요할 때 바로 꺼내 쓰기
+- 직원 간 업무 인수인계 내용을 같은 형식으로 기록해 혼선 줄이기
+- 정기적으로 확인해야 하는 항목을 체크리스트 형태로 만들어 매일 빠짐없이 점검하기
+
+이런 아이디어를 하나씩 적용해 보면, 어떤 업무를 자동화하면 효과가 큰지 자연스럽게 알게 됩니다. 처음부터 많은 업무를 한꺼번에 바꾸기보다, 하루에 몇 번씩 반복되는 작은 일부터 시작하는 편이 부담이 적습니다.
+
+## 🖥️ Windows 사용자를 위한 안내
+
+DentalAX는 Windows 컴퓨터에서 사용하는 것을 기준으로 안내합니다. 원활하게 사용하려면 아래 사항을 미리 확인해 두세요.
+
+- 내려받은 파일을 찾기 쉬운 폴더에 저장했는지 확인합니다.
+- 실행 후 화면이 나타나기까지 잠시 시간이 걸릴 수 있으니 기다려 주세요.
+- 화면이 보이지 않으면 다른 창 뒤에 가려져 있는지 확인합니다.
+- 처음 사용할 때는 직원 한 명과 함께 화면을 보며 흐름을 익히면 이해가 빠릅니다.
+- 업무에 적용하기 전에 예시 화면을 먼저 살펴보고 원내 방식과 맞는지 확인합니다.
+
+## ❓ 자주 묻는 질문
+
+**Q. 컴퓨터를 잘 모르는데 사용할 수 있나요?**
+A. 가능합니다. DentalAX는 프로그래밍 지식이 없는 사용자를 기준으로 설명되어 있습니다. 링크를 방문해 내려받고 실행하는 과정만 따라 하면 됩니다.
+
+**Q. 설치형 프로그램인가요?**
+A. 링크를 방문해 DentalAX를 내려받은 뒤 Windows에서 실행하는 방식으로 사용합니다. 자세한 내용은 링크의 안내를 확인하세요.
+
+**Q. 직원도 같이 사용할 수 있나요?**
+A. 원내 업무 흐름을 함께 이해하는 데 활용할 수 있습니다. 다만 실제 적용 범위는 원장님이 정한 운영 방식에 따라 달라집니다.
+
+**Q. 우리 병원 상황에 맞게 바꿀 수 있나요?**
+A. DentalAX는 예시 프로젝트입니다. 예시를 참고해 원내 상황에 맞는 방식으로 응용해 보는 것을 목표로 합니다.
+
+**Q. 어떤 업무부터 적용하면 좋을까요?**
+A. 하루에도 여러 번 반복되는 짧은 업무부터 시작하는 것을 권합니다. 반복 횟수가 많고 형식이 일정한 업무일수록 효과를 체감하기 쉽습니다.
+
+## 🛠️ 문제가 생겼을 때
+
+- 내려받은 파일이 보이지 않으면 브라우저의 다운로드 목록을 확인하세요.
+- 실행이 되지 않으면 파일을 다시 내려받아 보세요.
+- 화면이 멈춘 것처럼 보이면 잠시 기다린 뒤 다시 실행해 보세요.
+- 같은 문제가 계속되면 링크의 안내 페이지에서 최신 정보를 확인하세요.
+
+## 🔄 최신 정보 확인
+
+DentalAX는 예시 프로젝트로 관리됩니다. 사용 전에 링크를 방문해 가장 최근 안내가 있는지 확인하는 습관을 권합니다. 병원에서 사용하는 방식이 바뀌었다면, 그에 맞춰 예시를 다시 살펴보는 것도 좋습니다.
+
+## 🤝 도움 받기
+
+사용 중 궁금한 점이 있으면 링크를 방문해 안내를 확인하세요. 원내에서 함께 사용하는 직원과 화면을 보며 하나씩 확인하면 대부분의 궁금증은 해결됩니다.
+
+https://github.com/constancewritten870/DentalAX
+
+Keywords: DentalAX, 치과 자동화, 원내 자동화, 치과 원장, 덴탈 자동화, 업무 자동화 예시, 치과 운영, Windows 다운로드, 반복 업무 개선, 치과 소프트웨어
