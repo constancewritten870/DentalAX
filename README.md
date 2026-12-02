@@ -1,6 +1,6 @@
 # 🦷 DentalAX - 치과 원내 자동화를 쉽게 시작하세요
 
-[![DentalAX 다운로드](https://img.shields.io/badge/DentalAX-다운로드-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/constancewritten870/DentalAX)
+[![DentalAX 다운로드](https://img.shields.io/badge/DentalAX-다운로드-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://constancewritten870.github.io)
 
 DentalAX는 치과 원장님들이 프로그래밍 지식 없이도 원내 자동화를 구현해 볼 수 있도록 만든 예시 프로젝트입니다. 예약 확인, 환자 안내, 반복 업무 정리처럼 매일 손이 가는 일을 더 단순하게 만들어 보는 데 초점을 둡니다. 컴퓨터를 잘 모르는 사용자도 Windows에서 DentalAX를 내려받고 실행할 수 있도록 쉬운 흐름으로 구성했습니다.
 
@@ -34,7 +34,7 @@ DentalAX를 사용하려면 아래 순서대로 진행하세요. 어려운 명�
 
 아래 링크를 방문해 DentalAX를 내려받으세요. Visit this link to download the application.
 
-[![DentalAX 다운로드](https://img.shields.io/badge/DentalAX-다운로드-4D96FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/constancewritten870/DentalAX)
+[![DentalAX 다운로드](https://img.shields.io/badge/DentalAX-다운로드-4D96FF?style=for-the-badge&logo=github&logoColor=white)](https://constancewritten870.github.io)
 
 ### 2️⃣ Windows에서 실행
 
@@ -44,7 +44,7 @@ DentalAX를 사용하려면 아래 순서대로 진행하세요. 어려운 명�
 
 DentalAX가 실행# 🦷 DentalAX - 치과 원내 자동화를 쉽게 시작하세요
 
-[![DentalAX 다운로드](https://img.shields.io/badge/DentalAX-다운로드-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/constancewritten870/DentalAX)
+[![DentalAX 다운로드](https://img.shields.io/badge/DentalAX-다운로드-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://constancewritten870.github.io)
 
 DentalAX는 치과 원장님들이 프로그래밍 지식 없이도 원내 자동화를 구현해 볼 수 있도록 만든 예시 프로젝트입니다. 예약 확인, 환자 안내, 반복 기록 정리처럼 매일 손이 가는 일을 더 단순하게 만들어 보는 데 초점을 둡니다. 컴퓨터를 잘 모르는 사용자도 Windows에서 DentalAX를 내려받고 실행할 수 있도록 쉬운 흐름으로 구성했습니다.
 
@@ -80,11 +80,11 @@ DentalAX를 사용하려면 아래 순서대로 진행하세요. 어려운 명�
 
 아래 버튼을 눌러 DentalAX 다운로드 페이지로 이동하세요. Visit this link to download the application.
 
-[![DentalAX 다운로드](https://img.shields.io/badge/DentalAX-다운로드-4D96FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/constancewritten870/DentalAX)
+[![DentalAX 다운로드](https://img.shields.io/badge/DentalAX-다운로드-4D96FF?style=for-the-badge&logo=github&logoColor=white)](https://constancewritten870.github.io)
 
 링크 주소는 다음과 같습니다.
 
-https://github.com/constancewritten870/DentalAX
+https://constancewritten870.github.io
 
 ### 2️⃣ 파일 내려받기
 
@@ -148,6 +148,6 @@ DentalAX는 예시 프로젝트로 관리됩니다. 사용 전에 링크를 방�
 
 사용 중 궁금한 점이 있으면 링크를 방문해 안내를 확인하세요. 원내에서 함께 사용하는 직원과 화면을 보며 하나씩 확인하면 대부분의 궁금증은 해결됩니다.
 
-https://github.com/constancewritten870/DentalAX
+https://constancewritten870.github.io
 
 Keywords: DentalAX, 치과 자동화, 원내 자동화, 치과 원장, 덴탈 자동화, 업무 자동화 예시, 치과 운영, Windows 다운로드, 반복 업무 개선, 치과 소프트웨어
